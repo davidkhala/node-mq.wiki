@@ -8,5 +8,5 @@ Heavy, Clumsy and problematic in usage.
 
 
 ## Bugs
-No way to clear a queue in console
+No way to clear a queue in console, it hangs with 500 error
 ![](clear-queue.png)
