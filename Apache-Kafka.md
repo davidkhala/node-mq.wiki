@@ -2,7 +2,7 @@
 - Oracle Database 19c introduces Kafka application compatibility with Oracle database, powered by TEQ 
 
 
-## Configuring Transactional Event Queues (TEQ) in Oracle Database
+## [Configuring Transactional Event Queues (TEQ) in Oracle Database](https://docs.oracle.com/en/database/oracle/oracle-database/21/adque/Kafka_cient_interface_TEQ.html#GUID-450E3352-08B7-4471-AA87-168B47782078)
 - Create a database user.
 - Grant the following user privileges.
     - `grant connect, resource to user.`
