@@ -1,2 +1,2 @@
 - [ksqlDB](https://ksqldb.io/) is well worth checking out for developers looking to build streaming applications while taking advantage of their familiarity with relational databases.
-- 
+- Oracle Database 19c introduces Kafka application compatibility with Oracle database, powered by TEQ 
