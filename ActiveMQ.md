@@ -15,7 +15,7 @@
 
 ### Connect
 - default credential: admin:admin
-- protocol: [Stomp](https://activemq.apache.org/stomp.html)
+- protocol: [STOMP](https://activemq.apache.org/stomp.html)
 ## Cloud Host provider
 - GCP
     - [Container](https://console.cloud.google.com/marketplace/product/google/activemq5)
