@@ -1,0 +1,1 @@
+npm `@confluentinc/kafka-javascript` released at 2024 April 25
